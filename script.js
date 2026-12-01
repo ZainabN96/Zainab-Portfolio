@@ -80,12 +80,12 @@ animateParticles();
 ===================================================== */
 const typedEl = document.getElementById('typedText');
 const TEXTS   = [
-  'Senior Full-Stack Developer',
+  'Full-Stack Developer',
   'Technical Trainer',
-  'ASP.NET Core Expert',
+  'ASP.NET Core Developer',
   'Angular Developer',
-  'REST API Architect',
-  'Enterprise Solutions Builder'
+  'REST API Developer',
+  'Data Science Student'
 ];
 let tIdx = 0, cIdx = 0, isDeleting = false;
 
